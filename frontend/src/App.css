@@ -1,0 +1,67 @@
+/* Ana uygulama stilleri */
+.App {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app-header {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.app-header h1 {
+  color: #667eea;
+  font-size: 28px;
+  margin: 0;
+}
+
+.user-type-selector {
+  display: flex;
+  gap: 10px;
+}
+
+.user-type-selector button {
+  padding: 10px 20px;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.user-type-selector button:hover {
+  background: #f0f0ff;
+}
+
+.user-type-selector button.active {
+  background: #667eea;
+  color: white;
+}
+
+.app-main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Responsive tasarım */
+@media (max-width: 768px) {
+  .app-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .app-header h1 {
+    font-size: 22px;
+  }
+}
+
